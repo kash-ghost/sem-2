@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>using media query</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        div{
+            border:15px solid purple;
+            height: 250px;
+            width:150px;
+            margin:10px;
+            padding: 15px;
+            background-color: peachpuff;
+            
+        }
+        container{
+            border:15px solid purple ;
+            height: 400px;
+            width:620px;
+            margin:10px;
+            padding: 15px;
+            background-color: rgb(230, 213, 199);
+            display: flex;
+            text-align-last: center;
+            text-size-adjust: initial 50px;
+        }
+        container1{
+            border:15px solid rgb(0, 128, 107) ;
+            height: 330px;
+            width:470px;
+            margin:10px;
+            padding: 15px;
+            background-color: rgb(230, 213, 199);
+            display: flex;
+        }
+        .container2 {
+            border:15px solid rgb(128, 0, 0) ;
+            height: 315px;
+            width:620px;
+            margin:10px;
+            padding: 15px;
+            background-color: rgb(230, 213, 199);
+            display: inline;
+            text-size-adjust: 200px;
+            transition: transform 0.3s ease-in-out;
+            transform: scale(1.2);
+        }
+        .container {
+          width: 100px;
+          height: 100px;
+          background-color: blue;
+          transition: background-color 0.5s ease-in-out, width 0.3s linear;
+        }
+    </style>
+</head>
+<body>
+    <container>
+        <container2>
+            <h1>   BCA</h1>
+            <h2>at KR MANGALAM UNIVERSITY</h2>
+            <P>#1 RPIVATE UNIVERSITY OF HARYANA</P>
+        </container2>
+    </container>
+    <container>
+        <container1>
+        <div>
+             <h2>Bachelors in Computer Application</h2>
+             <p>SPECIALITY = CYBERSECURITY</p>
+          </div>
+        </container1>
+        <container1>
+          <div>
+             <p>we are here studying web development and currrent topic is media query</p>
+          </div>
+        </container1>
+    </container>
+    <container>
+        <container1>
+        <div>
+             <h2>>STUDENT NAME -</h2>
+             <P>KASH</P>
+             <p>2501660005</p>
+             <p>SPECIALITY = CYBERSECURITY</p>
+          </div>
+        </container1>
+        <container1>
+          <div>
+             <p>website by KASH bca CYBERSECURITY</p>
+          </div>
+        </container1>
+    </container>
+</body>
+</html>
